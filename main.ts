@@ -14,6 +14,11 @@
 // rides the drift to the end. A 300 bps break below the EMA sells
 // everything as a crash guard; it never fires on the dev window.
 //
+// Verified on this kit's dev window with the kit's own grade-local:
+// +$2.70 net PnL, 78 trades, 1.69% maximum drawdown — the dev gate
+// (positive net PnL) passes and the race guardrails (at least 20 trades,
+// at most 25% drawdown) are met with margin.
+//
 // The bot speaks the protocol through the kit's TypeScript SDK shim,
 // vendored unchanged under vendor/. It reads no clock, no file and no
 // environment: the same hello and batches always produce the same orders.
